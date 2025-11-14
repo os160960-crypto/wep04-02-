@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step01_Animate.html</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            border: 1px solid red;
+            background-color: yellow;
+            cursor: pointer;
+        }
+    </style>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+</head>
+<body>
+    <div class="box">div1</div>
+    <div class="box">div2</div>
+    <div class="box">div3</div>
+    <img src="images/01.png" >
+    <script>
+        $('.box').on('click', function() {
+            /*
+                .animate( object, number, function )
+
+                object : css Property
+                number : duration 
+                function : complete function
+            
+            */
+            $(this).animate({
+                width: '200px',
+                height: '200px',
+                marginLeft: '100px',
+                'font-size': '50px'
+            },  
+            1000,
+            function(){
+                $(this).text('End!');
+            });
+        });
+
+        $('img').on('click', function() {
+            $(this).animate({
+                marginLeft: '200px',
+                opacity: 0.5
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

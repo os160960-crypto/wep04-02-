@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step06_MakeEl.html</title>
+    <style>
+        .active {color: red;}
+        #one {background-color: yellow;}
+    </style>
+</head>
+<body>
+    <div class="wrapper"></div>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script>
+        $('<img>')
+        .attr('src', 'images/icon1.png')
+        .appendTo('.wrapper');
+        
+
+        const div = $('<div>').text('마리오').addClass('active').attr('id', 'one');
+        $('.wrapper').append(div)
+    </script>
+</body>
+</html>

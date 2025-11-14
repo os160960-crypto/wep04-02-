@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step13_Resize.html</title>
+    <style>
+        .wrapper {width: 100px;height: 100px; background-color: red;}
+        .box {width: 30px; height:30px; padding: 10px;background-color: yellow;border: 3px solid blue;}
+    </style>
+</head>
+<body>
+    <p id="myConsole"></p>
+    <div class="wrapper">
+        <div class="box"></div>
+    </div>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script>
+        $(window).on('resize', function(){
+            $('#myConsole').text($(this).width())
+        });
+
+        const width = $('.box').width();
+        const innerWidth = $('.box').ineerWidth();
+        const outerWidth = $('.box').outerWidth();
+
+        $('.box').text(`${width},${innerWidth},${outerWidth}`);
+    </script>
+</body>
+</html>

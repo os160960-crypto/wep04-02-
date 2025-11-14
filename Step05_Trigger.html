@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step05_Trigger.html</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">box</div>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script>
+        $('.box').on('click', function(){
+            $('.box').animate({marginLeft:10});
+        });
+
+        /*
+            [ trigger 메서드 ]
+            이벤트를 직접 제어하지 않아도 이벤트를 발생시킬 수 있다.
+        */
+       $('.box').trigger('click');
+    </script>
+</body>
+</html>

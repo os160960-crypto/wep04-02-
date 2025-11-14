@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step02_Attr.html</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background: red;
+        }
+        .active {background-color: blue;}
+    </style>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+</head>
+<body>
+    <a href="#">CLICK</a>
+    <input type="text">
+    <div class="box"></div>
+    <script>
+        $('a').attr('href', 'https://naver.com'); // 속성 바꾸기 
+        console.log($('a').attr('href')); // 속성 가져오기
+
+        $('input').arrt('type', 'password');
+
+        $('div').attr('class', 'box active');
+    </script>
+</body>
+</html>

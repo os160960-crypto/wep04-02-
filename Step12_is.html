@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step12_is.html</title>
+    <style>
+        .box1{width: 100px;height: 100px;background-color: red;}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <ul id="list">
+            <li>item01</li>
+            <li>item02</li>
+            <li>item03</li>
+        </ul>
+        <button type="button">CLICK</button>
+    </div>
+    <div class="box1">box</div>
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script>
+        /*
+            [ is 메서드 ]
+            선택한 요소 중 하나가 is(선택 Elment)와 일치하는지 확인
+            true / false 
+        */
+    $('button').on('click', function(){
+        let ulBool = $('.box').children().is('#list')
+
+        if(ulBool){
+            alert('list 아이디가 있습니다');
+        } else {
+            alert('list 아이디가 없습니다');
+        }
+    })
+
+    $('.box1').on('click',function(){
+        $(this).animate({marginLeft:100},5000 );
+    });
+    setInterval(function(){
+        $('.box1').text($('.box1').is(':animated'));
+    },500)
+    </script>
+</body>
+</html>
